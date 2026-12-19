@@ -29,3 +29,4 @@ print("count > 50:", high_age_mask.sum())
 # whereas numpy std uses population std (ddof=0) by default.
 age_norm = (age_arr - age_arr.mean()) / age_arr.std()
 print("normalized sample (first 5):", age_norm[:5])
+print(df.groupby("pclass", dropna=False)["fare"].agg(["mean", "median"]).head())
