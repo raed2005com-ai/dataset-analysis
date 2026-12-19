@@ -1,4 +1,6 @@
 import pandas as pd
+print("Shape:", df.shape, "Dtypes:", df.dtypes.to_dict())
+
 
 df = pd.read_csv("data/titanic3.csv")
 
